@@ -2,11 +2,11 @@
 class Akash < Formula
   desc "Blockchain-powered decentralized compute platform"
   homepage "https://akash.network"
-  version "2.2.0"
+  version "2.3.0"
 
   on_macos do
-    url "https://github.com/akash-network/node/releases/download/v2.2.0/akash_darwin_all.zip"
-    sha256 "d1f659c4e2f078998416b04a7a095d13b3f44b5dbe195ce41a4b07522f86bba3"
+    url "https://github.com/akash-network/node/releases/download/v2.3.0/akash_darwin_all.zip"
+    sha256 "34cb9bb7a25eac6544bb03a8b119c854bdae3bb0b51efab6ff413ecc90fcb58c"
 
     def install
       bin.install "akash"
@@ -15,16 +15,16 @@ class Akash < Formula
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/akash-network/node/releases/download/v2.2.0/akash_linux_arm64.zip"
-      sha256 "438711040551e5a086f8bb0b0ec41c3dfd82fd129f216574e421bb94852ed6f5"
+      url "https://github.com/akash-network/node/releases/download/v2.3.0/akash_linux_arm64.zip"
+      sha256 "4b3d9ab209a8fa209f37da81b4a2bc52aaf241db1b12f9b6103f5c1ac20287fe"
 
       def install
         bin.install "akash"
       end
     end
     if Hardware::CPU.intel?
-      url "https://github.com/akash-network/node/releases/download/v2.2.0/akash_linux_amd64.zip"
-      sha256 "0fc9d35bb327661116f8691fb7de612897e9753e7dc92fcfdb694a7941b69d8a"
+      url "https://github.com/akash-network/node/releases/download/v2.3.0/akash_linux_amd64.zip"
+      sha256 "fa36768b76a8cec8b438d600610ff91671c3208cf20f829edf3ba790df23ae65"
 
       def install
         bin.install "akash"

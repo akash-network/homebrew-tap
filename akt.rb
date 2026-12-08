@@ -5,12 +5,12 @@
 class Akt < Formula
   desc "Unified CLI for the Akash Network"
   homepage "https://akash.network"
-  version "1.1.2"
+  version "1.1.3"
   license "Apache-2.0"
 
   on_macos do
-    url "https://github.com/akash-network/akt/releases/download/v1.1.2/akt_1.1.2_darwin_all.zip"
-    sha256 "472d6deb5f352f01df295e6aff1a0254fff89a7039a61465707106ab8cd9a8d5"
+    url "https://github.com/akash-network/akt/releases/download/v1.1.3/akt_1.1.3_darwin_all.zip"
+    sha256 "8c6b3a4cf0e081ecc92f971fc12161de1378e4d98ea5b44014ec2b7d6fe3bd80"
 
     define_method(:install) do
       bin.install "akt"
@@ -19,15 +19,15 @@ class Akt < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/akash-network/akt/releases/download/v1.1.2/akt_1.1.2_linux_amd64.zip"
-      sha256 "94edf4fa90f8477fd5c21b27855edc81e0a1a6a1572a336decf078385c8b1e26"
+      url "https://github.com/akash-network/akt/releases/download/v1.1.3/akt_1.1.3_linux_amd64.zip"
+      sha256 "89456f5e580ef159b703ebe900ddc0152285b3d002bb94988e5d6727728b89bc"
       define_method(:install) do
         bin.install "akt"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/akash-network/akt/releases/download/v1.1.2/akt_1.1.2_linux_arm64.zip"
-      sha256 "b9d2ab189b60f3f503be40394db5612d4a20b690d36075f149676b2b26dcc800"
+      url "https://github.com/akash-network/akt/releases/download/v1.1.3/akt_1.1.3_linux_arm64.zip"
+      sha256 "97bb38f16db98a1f27f2ad1b2e593c2e54ea8ed386fed35be4329be6672d5c3a"
       define_method(:install) do
         bin.install "akt"
       end
